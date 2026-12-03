@@ -4,7 +4,6 @@
 }
 
 body {
-   height: 100vh;
    background-color: #f9f9ffef;
    font-family: 'Poppins', sans-serif;
 }
@@ -195,8 +194,8 @@ body {
 }
 
 .icono-tarjeta{
-  width: 30px;
-  height: 30px;
+  width: 70px;
+  height: 70px;
 }
 
 .titulo-tarjeta {
@@ -320,7 +319,6 @@ body {
    padding: 10px 0;     
 }
 
-/** Aqui es donde voy  **/
 
 .contenedor-test{
    margin-top: 80px;
@@ -344,11 +342,65 @@ body {
 
 }
 
-.info-text{
+.titulo-test{
+   font-size: 24px;
+   font-weight: bold;
+   margin: 0 20px ;
+   padding: 0 10px;
+
 }
 
+.check {width: 40px;
+   height: 40px;
+   margin-right: 10px;
+   margin-top: 10px;
 
+}
 
+.descripcion-test{
+   font-size: 14px;
+   margin: 0 10px ;
+   padding: 0 10px;
+}
+
+.boton-hacertest1{
+   color: #9b10f8;
+   font-size: 16px;
+   background: #ffffff ;
+   border-radius: 8px;
+   border:none;
+   width: 220px;
+   height: 50px;
+   margin-top: 20px;
+   font-weight: bold;
+}
+
+.icono-test{
+   width: 350px;
+   height: 300px;
+
+}
+
+/** Aqui es donde voy  **/
+
+.tarjetadeorientados{
+   background: linear-gradient(#f1f0fa,#ffffff);  
+}
+
+.orientados{
+   display: grid;
+   grid-template-columns: 370px 370px 370px;
+   justify-content: center;
+   grid-gap: 30px;
+   padding: 40px 0;
+}
+.numero-personas{ 
+   text-align: center;
+   font-size:35px;
+   border-radius: 20px;
+   border: 1px solid;
+
+}
 
 footer{
    background-color:#f0f9f7;
