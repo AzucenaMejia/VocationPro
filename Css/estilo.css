@@ -385,22 +385,41 @@ body {
 
 .tarjetadeorientados{
    background: linear-gradient(#f1f0fa,#ffffff);  
+   height: 300px;
 }
 
 .orientados{
    display: grid;
    grid-template-columns: 370px 370px 370px;
+   height: 120px;
    justify-content: center;
    grid-gap: 30px;
-   padding: 40px 0;
+   padding: 90px 0;
 }
 .numero-personas{ 
+   box-shadow: 5px 5px rgb(235, 234, 234), 0em 0 0.4em rgb(235, 235, 235);
+   border-left: 5px solid;
+   background: #fcfcfc;
    text-align: center;
    font-size:35px;
    border-radius: 20px;
-   border: 1px solid;
-
+   border: 2px solid #fffdfd;
 }
+
+.personas-orientadas{
+   font-size: 40px;
+   text-align: center;
+   color: #f0138d;
+   padding: 0 30px;
+}
+
+.descripcion-orientadas{
+   font-size: 16px;
+   text-align: center;
+   color: #3e3e3e;
+}
+
+
 
 footer{
    background-color:#f0f9f7;
