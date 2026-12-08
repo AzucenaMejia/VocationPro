@@ -69,6 +69,8 @@ body {
    height: 40px;
 }
 
+/** Banner  **/
+
 .container-banner{
    background-image: url('/Componentes/Imagenes/banner.png'); 
    background-size: cover;
@@ -319,6 +321,8 @@ body {
    padding: 10px 0;     
 }
 
+/** sección test  **/
+
 
 .contenedor-test{
    margin-top: 80px;
@@ -381,10 +385,10 @@ body {
 
 }
 
-/** Aqui es donde voy  **/
+/** personas orientadas **/
 
 .tarjetadeorientados{
-   background: linear-gradient(#f1f0fa,#ffffff);  
+   background: linear-gradient(#f1f0fa,#fef4fa);  
    height: 300px;
 }
 
@@ -420,7 +424,59 @@ body {
    color: #3e3e3e;
 }
 
+/** Contacto  **/
+/** Aqui es donde voy  **/
 
+.contacto{
+margin-top: 80px;   
+}
+
+.contenido-contacto{
+   text-align: center;
+   justify-content: center;
+}
+
+.titulo-contacto{
+   color: #353535;
+   font-size: 30px;
+   
+}
+
+.descripcion-contacto {  
+   justify-content: center;
+   padding: 0 210px;
+   font-size: 18px;
+   color:#626161;
+   margin-top: 20px;
+
+}
+
+.boton-agendar{
+   background: linear-gradient(to right, #544ef3, #9b10f8);
+   color: #ffffff;
+   border: none;
+   border-radius: 7px;
+   width: 220px;
+   height: 50px;
+   font-size: 16px;
+   margin-right: 10px;
+   margin-top: 20px;
+}
+
+.boton-planes {
+   background-color: #ffffff;
+   color: #544ef3;
+   border: 2px solid #544ef3;
+   border-radius: 7px;
+   width: 160px;
+   height: 50px;
+   font-size: 16px;
+}
+
+
+
+
+/** pie de pagina  **/
 
 footer{
    background-color:#f0f9f7;
@@ -428,3 +484,5 @@ footer{
    margin-top: 50px;
    padding: 50px 30px;
 }
+
+
