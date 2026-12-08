@@ -480,9 +480,11 @@ margin-top: 80px;
 
 footer{
    background-color:#f0f9f7;
-   border: 1px solid #e0e0e0;
+   border-top: 1px solid #e0e0e0;
    margin-top: 50px;
    padding: 50px 30px;
+   padding: 20px 0;
+
 }
 
 .contenido-footer{
@@ -492,18 +494,42 @@ footer{
 }
 
 .columna-footer{
-   list-style: none;
-   padding: 0;
-   margin: 0 40px;
+   width: 390px;
+   padding: 30px;
+
 }
 
 .logo-footer {
    width:130px;
    height: 50px;
 }
-
-.lista-footer{
-   list-style: none;
-   align-items: center;
+.descripcion-footer {
+   color:#575757;
+   font-size: 14px;
 }
 
+.titulo-footer {
+   font-size: 16px;
+   color: #262626;
+   margin-bottom: 25px;
+}
+
+.lista-footer li{
+   margin-bottom: 15px;
+   list-style: none;
+   font-size: 14px;
+}
+
+.lista-footer li a{
+   text-decoration: none;
+   color: #575757;
+
+}
+
+.derechos-footer {
+   border-top: 1px  solid #e0e0e0;
+   text-align:center;
+   padding: 30px 0;
+   color: #575757;
+   font-size: 14px;
+}
