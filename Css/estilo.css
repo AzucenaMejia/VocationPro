@@ -5,7 +5,7 @@
 
 body {
    background-color: #f9f9ffef;
-   font-family: 'Poppins', sans-serif;
+   font-family: sans-serif;
 }
 
 .menu{
@@ -425,7 +425,6 @@ body {
 }
 
 /** Contacto  **/
-/** Aqui es donde voy  **/
 
 .contacto{
 margin-top: 80px;   
@@ -438,8 +437,7 @@ margin-top: 80px;
 
 .titulo-contacto{
    color: #353535;
-   font-size: 30px;
-   
+   font-size: 30px; 
 }
 
 .descripcion-contacto {  
@@ -448,7 +446,6 @@ margin-top: 80px;
    font-size: 18px;
    color:#626161;
    margin-top: 20px;
-
 }
 
 .boton-agendar{
@@ -478,6 +475,9 @@ margin-top: 80px;
 
 /** pie de pagina  **/
 
+/** Aqui es donde voy  **/
+
+
 footer{
    background-color:#f0f9f7;
    border: 1px solid #e0e0e0;
@@ -485,4 +485,25 @@ footer{
    padding: 50px 30px;
 }
 
+.contenido-footer{
+   display: flex;
+   justify-content: column;
+
+}
+
+.columna-footer{
+   list-style: none;
+   padding: 0;
+   margin: 0 40px;
+}
+
+.logo-footer {
+   width:130px;
+   height: 50px;
+}
+
+.lista-footer{
+   list-style: none;
+   align-items: center;
+}
 
