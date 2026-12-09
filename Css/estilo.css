@@ -14,8 +14,8 @@ body {
    position: fixed;
    display: flex; 
    width: 100%;
-   font-size: 15px;
-   height: 70px;
+   font-size: 16px;
+   height: 63px;
    background-color: #fdfdfd;
    justify-content: space-between;
    align-items: center;
@@ -23,9 +23,9 @@ body {
 }
 
 .logo-menu{
-   height: 48px;
+   height: 45px;
    width: 165px;
-   margin-left: 20px;
+   margin-left: 30px;
 }
 
 .menu ul {
@@ -36,19 +36,18 @@ body {
 }
 
 .menu ul li {
-   padding: 20px;
+   padding: 16px;
 }
 
 .menu ul li a {
    text-decoration: none;
-   color: #55595c;
-   transition: color 0.3s ease;  
+   color: #717172; 
 }
  
 .botones-menu{
    display: flex;
    align-items: center;
-   margin: 20px;
+   margin: 30px;
 }
 
 .botones-menu li{
@@ -58,17 +57,21 @@ body {
 
 .iniciar-sesion {
    text-decoration: none;
-   color: #595757;
+   color: #717160;
    padding: 30px;
+   font-weight: 500;
+   
 }
 
 .comenzar {
    color: #ffffff;
    background: linear-gradient(to right, #544ef3, #9f08eb);
-   border-radius: 7px;
+   border-radius: 10px;
    border:none;
-   width: 100px;
+   width: 105px;
    height: 40px;
+   font-weight:bold;
+   font-size: 15px;
 }
 
 /** Banner  **/
