@@ -1,3 +1,5 @@
+@import url('https://googleapis.com');
+
 * {
    margin: 0;
    padding: 0;
@@ -5,7 +7,7 @@
 
 body {
    background-color: #f9f9ffef;
-   font-family: sans-serif;
+   font-family: 'Open Sans', 'Segoe UI', sans-serif;
 }
 
 .menu{
@@ -39,7 +41,7 @@ body {
 
 .menu ul li a {
    text-decoration: none;
-   color: #797878;
+   color: #55595c;
    transition: color 0.3s ease;  
 }
  
