@@ -80,7 +80,6 @@ body {
    background-size: cover;
    background-repeat: no-repeat;
    background-position: center;
-   width: 100%;
 }
 .contenido-banner {
    display: flex;
@@ -170,7 +169,7 @@ body {
 .servicios {
    background-color: #fdfefef6;
    height: 600px;
-   padding: 90px 0;  
+   padding: 140px 0; 
 }
 
 .titulo-servicios {
@@ -185,15 +184,16 @@ body {
    text-align: center;
    color: #5e5e5e;
    padding: 0 30px;
-   font-size: 16px;
+   font-size: 17px;
+   margin-bottom: 30px;
 }
 
 .tarjeta-servicios{
    display: grid;
-   grid-template-columns: 370px 370px 370px;
+   grid-template-columns: 380px 380px 380px;
    justify-content: center;
    grid-gap: 30px;
-   padding: 40px 0;
+   padding: 30px 0;
 }
 
 .tarjeta-item {
@@ -203,18 +203,19 @@ body {
 }
 
 .icono-tarjeta{
-  width: 70px;
-  height: 70px;
+  width: 75px;
+  height: 75px;
 }
 
 .titulo-tarjeta {
-   font-size: 15px;
+   font-size: 18px;
+   font-weight: 500;
    color: #3e3e3e;
    margin-bottom: 10px;
 }
 
 .descripcion-tarjeta {
-   font-size: 14px;
+   font-size: 16px;
    color: #575757;
    margin-bottom: 10px;
 }
